@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>El Chat - Proyecto</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+      
+<header>
+    <h1>El Chat </h1>
+        <td colspan="2">
+            <img src="https://img.freepik.com/vetores-gratis/conjunto-de-banners-horizontais-de-redes-sociais_1284-14089.jpg?w=826&t=st=1655354835~exp=1655355435~hmac=0521e5c3cd77e295f3ed7f0925e989e4537bdc5c4c9723d54cff9a5226a5517c" width="100%">
+        </td>
+
+</header>
+
+<nav>
+    <ul>
+        <li><button onclick="mostrarSeccion('inicio')">Inicio</button></li>
+        <li><button onclick="mostrarSeccion('quees')">¿Qué es un chat?</button></li>
+        <li><button onclick="mostrarSeccion('historia')">Historia</button></li>
+        <li><button onclick="mostrarSeccion('caracteristicas')">Características</button></li>
+        <li><button onclick="mostrarSeccion('tipos')">Tipos de chat</button></li>
+        <li><button onclick="mostrarSeccion('servicios')">Servicios más utilizados</button></li>
+        <li><button onclick="mostrarSeccion('elementos')">Elementos del chat</button></li>
+        <li><button onclick="mostrarSeccion('ventajas')">Ventajas y Desventajas</button></li>
+        <li><button onclick="mostrarSeccion('bibliografia')">Bibliografía</button></li>
+    </ul>
+</nav>
+
+<main>
+
+<section id="inicio">
+    <h2>El chat</h2>
+    <p>En este pagina aprenderás sobre un poco sobre el chat, su historia, sus caracteristicas, los tipos de chat, los servicios mas utilizados, los elementos de un chat y las ventajas y desventajas.</p>
+
+    <div class="carrusel">
+        <div class="slides">
+            <img src="imagenes/web.webp" class="slide active">
+            <img src="imagenes/web1.webp" class="slide">
+            <img src="imagenes/web3.gif" class="slide">
+            <img src="imagenes/web4.webp" class="slide active">
+            <img src="imagenes/web5.jpeg" class="slide">
+            <img src="imagenes/web6.png" class="slide">
+            <img src="imagenes/web8.jpeg" class="slide active">
+            <img src="imagenes/web10.jpeg" class="slide">
+            <img src="imagenes/web11.jpeg" class="slide">
+            <img src="imagenes/web12.jpeg" class="slide">
+        </div>
+
+        <button class="prev" onclick="cambiarSlide(-1)">❮</button>
+        <button class="next" onclick="cambiarSlide(1)">❯</button>
+    </div>
+</section>
+
+<section id="quees">
+    <h2>¿Qué es un chat?</h2>
+    <p>Es un servicio de comunicación a través de internet que permite 
+establecer una conversación electrónica entre dos o más personas. 
+que requiere de un software para posibilitar un diálogo colectivo en 
+tiempo real, sin importar su ubicación geográfica. El intercambio de 
+información puede establecerse por escrito, archivos, imágenes, audio 
+o vídeo. </p>
+</section>
+
+<section id="historia">
+    <h2>Historia del chat</h2>
+    <p>Este tipo de comunicación nace en el año 1972, cuando se logra la 
+primera conversación bidireccional entre dos ordenadores. En esta 
+primera conversación participaron un psiquiatra y su paciente y fue toda 
+una revolución en ese momento. 
+En 1988, el científico Jarkko Oikarimen, logra crear el IRC o Internet 
+Relay Chat, el programa que permite que se puedan comunicar de 
+manera simultánea dos o más personas. 
+Después del IRC, se han ido creando otros servicios de chat que 
+intentan ser cada vez mejores para satisfacer las necesidades de un 
+número de usuarios cada vez más amplio debido a la aparición de los 
+teléfonos móviles inteligentes o Smartphones y al acceso a Internet en 
+ellos.</p>
+</section>
+
+<section id="caracteristicas">
+    <h2>Características del chat</h2>
+    <ul>
+        <li><b>Tiempo real:</b> Los mensajes enviados se reciben al instante, 
+        permitiendo una conversación fluida. </li>
+        <li><b>Multimedia:</b> Además de texto, permiten enviar imágenes, audios, 
+        documentos, videos y enlaces. </li>
+        <li><b>Tipos de sala:</b> Pueden ser privados entre dos o públicos que es una 
+        sala de chat temáticas donde todos pueden leer. </li>
+        <li><b>Uso de elementos visuales:</b> Uso frecuente de emojis, emoticonos, 
+        stickers y GIFs para añadir tono emocional a la conversación escrita.</li>
+        <li><b>Accesibilidad y ubicuidad:</b> Accesibles 24/7 a través de dispositivos 
+        móviles o computadoras, eliminando barreras geográficas. </li>
+        <li><b>Registro:</b> Las conversaciones a menudo quedan guardadas para 
+        revisión posterior.  </li>
+    </ul>
+</section>
+
+<section id="tipos">
+    <h2>Tipos de chat</h2>
+    <ul>
+        <li><b>Mensajes de texto:</b> Cómo su nombre indica la comunicación se hace a 
+        través de mensajes de texto. En este tipo de chat se pueden enviar 
+        también imágenes, vídeos, enlaces y documentos. 
+        <li><b>Videollamadas:</b> Son llamadas donde se combinan el audio y el vídeo 
+        de forma simultánea y bidireccional. Las videollamadas facilitan la 
+        comunicación entre personas que no se encuentran en la misma 
+        ciudad. Estas permiten que durante la duración de la misma se puedan 
+        compartir archivos e incluso la pantalla de otro dispositivo. 
+        <li><b>Mensajes por voz:</b> Muchas de las apps de mensajería han integrado la 
+        posibilidad de enviar mensajes de voz. Esto es muy conveniente para 
+        ciertos colectivos, como los ciegos.
+    </ul>
+</section>
+
+<section id="servicios">
+    <h2>Servicios más utilizados</h2>
+    <ul>
+        <li><b>Whatsapp:</b> La más utilizada del mundo ya que fue la primera que 
+        revoluciono la mensajería instantánea. Fue comprada por Facebook en 
+        el año 2014.</li>
+        <li><b>Telegram:</b> Esta aplicación la desarrollaron por los hermanos Nikolái y 
+        Pável Dúrov en el año 2013 en Rusia. Es una de las grandes 
+        competidoras de WhatsApp. </li>
+        <li><b>Skype:</b> Esta aplicación se creó en 2003 en la ciudad estonia de Tallin y 
+        fue adquirida por Microsoft en 2013. Es uno de los servicios de 
+        videoconferencia más usados del mundo.</li>
+        <li><b>Hangouts:</b> Desarrollado por Google, esta aplicación de mensajería es 
+        muy versátil y permite el envío de todo tipo de archívos. Se ha ampliado 
+        con el servicio de videollamadas Google Meet.</li>
+        <li><b>Zoom:</b> Servicio de videoconferencia que ha crecido mucho 
+        últimamente. Es un serio competidor de Skype.</li>
+    </ul>
+</section>
+
+<section id="elementos">
+    <h2>Elementos del chat</h2>
+    <ul>
+        <p>El chat puede estar integrado por varios elementos, que van a delimitar 
+        la forma de comunicarse de sus usuarios: </p>
+        <li><b>ADM:</b> Administradores del chat, que revisan que se cumplan las normas 
+        y que funcione todo correctamente.</li>
+        <li><b>Canales:</b> Entornos digitales en los que hay que entrar, para hablar con 
+        los demás usuarios presentes, normalmente de una temática concreta. </li>
+        <li><b>IrCOP:</b> Usuarios dedicados al mantenimiento óptimo de un chat. </li>
+        <li><b>Oper:</b> Entorno donde los usuarios pueden solicitar nuevos canales o 
+        información. </li>
+        <li><b>Salas de Charla:</b> Entornos digitales para la comunicación entre 
+        usuarios, normalmente sin una temática central, aunque los usuarios sí 
+        suelen mostrar rasgos afines, como una edad similar, la misma 
+        localización geográfica o conocerse como amigos.</li>
+        <li><b>Usuarios:</b> Personas conectadas que mantienen una conversación. 
+        También entran en esta distinción los robots encargados de la 
+        administración del chat. </li>
+    </ul>
+</section>
+
+<section id="ventajas">
+    <h2>Ventajas y Desventajas</h2>
+    <ul>
+        <h1><b>Ventajas del chat</b></h1>
+        <li>El chat permite entablar conversación con personas que pueden estar 
+        físicamente localizadas en diferentes partes del mundo.</li>
+        <li>La mayoría del chat son gratuitos. </li>
+        <li>EL chat permite compartir, es decir enviar o recibir imágenes, videos, 
+        enlaces web y en algunos casos hasta documentos. </li>
+        <li>Algunos tipos de chat permiten utilizar micrófonos y cámaras web para 
+        realizar conversaciones mas personalizadas. </li>
+        <li>El chat permite ver si uno de los contactos de una persona está 
+        disponible.</li>
+        <li>Muchas personas prefieren realizar una conversación por medio de un 
+        tipo de chat que hablar por teléfono. </li>
+
+        <h1><b>Desventajas del chat</b></h1>
+        <li>En el chat existen posibilidades de fraude. Algunas personas buscan 
+        conocer otras para obtener información personal que luego pueden 
+        utilizar para fines ilícitos.</li>
+        <li>Falsa identificación, si conoces a una persona por medio del chat, 
+        siempre existe el riesgo de que la otra persona pueda mentir sobre su 
+        nombre, edad, sexo, características físicas e incluso sobre sus 
+        verdaderas intensiones.</li>
+        <li>Al entablar conexión con otra persona a través del chat puede abrir la 
+        oportunidad de ser espiado, instalando algún spyware o ingresando 
+        remotamente para obtener información financiera y acceso a cuentas 
+        bancarias o tarjetas de crédito. 
+</li>
+       
+    </ul>
+</section>
+
+<section id="bibliografia">
+    <h2>Bibliografía</h2>
+    <p>Arimetrics. (s. f.). Qué es chat. Arimetrics Glosario Digital. Recuperado 
+    de https://www.arimetrics.com/glosario-digital/chat </p>
+    <p>Definicion.de. (s. f.). Chat: definición y concepto. Recuperado 
+    de https://definicion.de/chat/</p>
+    <p>CAVSI. (s. f.). ¿Cuáles son ventajas y desventajas del chat? CAVSI 
+    Blog. Recuperado de https://www.cavsi.com/espanol/blog/cuales-son
+    ventajas-y-desventajas-del-chat/</p>
+    <p>JVS Informática. (s. f.). Chat  Glosario. JVS Informática Blog. 
+    Recuperado de https://www.jvs-informatica.com/blog/glosario/chat/</p>
+</section>
+
+</main>
+
+<footer>
+    <p>Universida autonoma de chiapas</p>
+    <p>Facultad de contaduria y administracion, campus l</p>
+    <p>Licenciatura en sistemas computacionales</p>
+    <p>Alumna: Lucero Alejandra López Hernández</p>
+</footer>
+
+<script src="js/script.js"></script>
+
+</body>
+</html>
